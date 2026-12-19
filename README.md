@@ -171,3 +171,9 @@ If you use a chart, cite it by figure number — each of the 24 charts on the po
 - **Data and charts** (`axes.json`, the 24 SVGs on the pools page): CC BY 4.0, see `DATA-LICENSE.md`. Attribution: *World Myth Atlas, worldmythguide.com*.
 
 Corrections are welcome as issues. If a value is wrong against the text it cites, say which text and which line, and it will be changed on the site first and in this repository second — in that order, so that the two never disagree.
+
+## Where this data is used
+
+These axes are the scoring layer of **Myth Identity**, the 200-type test across 24 traditions at **worldmythguide.com/myth/**. The method page explains how the axes were built; the test page carries a "How to cite" line that points back here.
+
+If you quote it, cite the version (v1.0.0). Corrections are then auditable instead of silent.
