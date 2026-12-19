@@ -174,6 +174,6 @@ Corrections are welcome as issues. If a value is wrong against the text it cites
 
 ## Where this data is used
 
-These axes are the scoring layer of **Myth Identity**, the 200-type test across 24 traditions at **worldmythguide.com/myth/**. The method page explains how the axes were built; the test page carries a "How to cite" line that points back here.
+These axes are the scoring layer of **Myth Identity**, the 200-type test across 24 traditions at [worldmythguide.com/myth](https://worldmythguide.com/myth/). The method page explains how the axes were built; the test page carries a "How to cite" line that points back here.
 
 If you quote it, cite the version (v1.0.0). Corrections are then auditable instead of silent.
