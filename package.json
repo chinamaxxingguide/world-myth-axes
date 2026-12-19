@@ -1,0 +1,27 @@
+{
+  "name": "world-myth-axes",
+  "version": "1.0.0",
+  "description": "Six-axis scores for 200 myth types across 24 tradition pools, plus the reference scorer behind World Myth Atlas.",
+  "type": "module",
+  "main": "score.mjs",
+  "scripts": {
+    "verify": "node verify.mjs",
+    "demo": "node score.mjs --pool greek --axes inner:71,solitude:50,motion:29,ritual:92,appetite:50,turn:71"
+  },
+  "keywords": [
+    "mythology",
+    "comparative-religion",
+    "open-data",
+    "ordinal-data"
+  ],
+  "author": "Hang Qing (World Myth Atlas)",
+  "homepage": "https://worldmythguide.com/method/pools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chinamaxxingguide/world-myth-axes.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

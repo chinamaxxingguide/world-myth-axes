@@ -1,0 +1,2351 @@
+{
+  "title": "World Myth Atlas — six-axis scores for 200 myth types",
+  "source": "https://worldmythguide.com/method/pools/",
+  "generated_from": "lib/pools.js",
+  "license": "CC BY 4.0",
+  "axes": [
+    "inner",
+    "solitude",
+    "motion",
+    "ritual",
+    "appetite",
+    "turn"
+  ],
+  "levels": [
+    8,
+    29,
+    50,
+    71,
+    92
+  ],
+  "weights": {
+    "inner": 1,
+    "solitude": 1,
+    "motion": 0.8,
+    "ritual": 0.8,
+    "appetite": 0.7,
+    "turn": 1
+  },
+  "pools": {
+    "am": {
+      "name": "Andean",
+      "figures": {
+        "illapa": {
+          "name": "Illapa",
+          "a": {
+            "inner": 8,
+            "solitude": 29,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "pariacaca": {
+          "name": "Pariacaca",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 8,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "mamaquilla": {
+          "name": "Mama Quilla",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 8
+          }
+        },
+        "mamacocha": {
+          "name": "Mama Cocha",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 8
+          }
+        },
+        "xipe": {
+          "name": "Xipe Totec",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "viracocha": {
+          "name": "Viracocha",
+          "a": {
+            "inner": 92,
+            "solitude": 71,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 92
+          }
+        },
+        "inti": {
+          "name": "Inti",
+          "a": {
+            "inner": 8,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "pachamama": {
+          "name": "Pachamama",
+          "a": {
+            "inner": 92,
+            "solitude": 71,
+            "motion": 8,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "ar": {
+      "name": "Armenian",
+      "figures": {
+        "hayk": {
+          "name": "Hayk",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 29,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "aramazd": {
+          "name": "Aramazd",
+          "a": {
+            "inner": 29,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 8
+          }
+        },
+        "anahit": {
+          "name": "Anahit",
+          "a": {
+            "inner": 29,
+            "solitude": 8,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "vahagn": {
+          "name": "Vahagn",
+          "a": {
+            "inner": 29,
+            "solitude": 71,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 92
+          }
+        },
+        "astghik": {
+          "name": "Astłik",
+          "a": {
+            "inner": 50,
+            "solitude": 8,
+            "motion": 29,
+            "ritual": 29,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "mihr": {
+          "name": "Mihr",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 8
+          }
+        },
+        "nane": {
+          "name": "Nane",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "tir": {
+          "name": "Tir",
+          "a": {
+            "inner": 92,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 50,
+            "appetite": 8,
+            "turn": 29
+          }
+        }
+      }
+    },
+    "az": {
+      "name": "Aztec",
+      "figures": {
+        "huitzilopochtli": {
+          "name": "Huitzilopochtli",
+          "a": {
+            "inner": 8,
+            "solitude": 71,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "tlaloc": {
+          "name": "Tlaloc",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 8
+          }
+        },
+        "quetzalcoatl": {
+          "name": "Quetzalcoatl",
+          "a": {
+            "inner": 8,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "tezcatlipoca": {
+          "name": "Tezcatlipoca",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 71
+          }
+        },
+        "coatlicue": {
+          "name": "Coatlicue",
+          "a": {
+            "inner": 29,
+            "solitude": 8,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "mictlantecuhtli": {
+          "name": "Mictlantecuhtli",
+          "a": {
+            "inner": 50,
+            "solitude": 92,
+            "motion": 71,
+            "ritual": 29,
+            "appetite": 29,
+            "turn": 8
+          }
+        },
+        "tonatiuh": {
+          "name": "Tonatiuh",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "xochiquetzal": {
+          "name": "Xochiquetzal",
+          "a": {
+            "inner": 71,
+            "solitude": 8,
+            "motion": 29,
+            "ritual": 29,
+            "appetite": 92,
+            "turn": 92
+          }
+        }
+      }
+    },
+    "bal": {
+      "name": "Baltic",
+      "figures": {
+        "perkunas": {
+          "name": "Perkūnas",
+          "a": {
+            "inner": 8,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "dievas": {
+          "name": "Dievas",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "laima": {
+          "name": "Laima",
+          "a": {
+            "inner": 71,
+            "solitude": 8,
+            "motion": 50,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "zemyna": {
+          "name": "Žemyna",
+          "a": {
+            "inner": 50,
+            "solitude": 8,
+            "motion": 8,
+            "ritual": 50,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "saule": {
+          "name": "Saulė",
+          "a": {
+            "inner": 50,
+            "solitude": 8,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "menuo": {
+          "name": "Mėnuo",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 29,
+            "ritual": 50,
+            "appetite": 8,
+            "turn": 71
+          }
+        },
+        "giltine": {
+          "name": "Giltinė",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 50,
+            "ritual": 50,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "velnias": {
+          "name": "Velnias",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 50,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "celtic": {
+      "name": "Celtic",
+      "figures": {
+        "lugh": {
+          "name": "Lugh",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "morrigan": {
+          "name": "The Morrígan",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 50,
+            "turn": 92
+          }
+        },
+        "cernunnos": {
+          "name": "Cernunnos",
+          "a": {
+            "inner": 92,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "manannan": {
+          "name": "Manannán mac Lir",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "brigid": {
+          "name": "Brigid",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 8
+          }
+        },
+        "ogma": {
+          "name": "Ogma",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "aengus": {
+          "name": "Aengus Óg",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 29,
+            "appetite": 92,
+            "turn": 71
+          }
+        },
+        "nuada": {
+          "name": "Nuada",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "cn": {
+      "name": "Chinese",
+      "figures": {
+        "fuxi": {
+          "name": "Fuxi",
+          "a": {
+            "inner": 92,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "nuwa": {
+          "name": "Nüwa",
+          "a": {
+            "inner": 29,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 92
+          }
+        },
+        "xiwangmu": {
+          "name": "Xiwangmu",
+          "a": {
+            "inner": 50,
+            "solitude": 92,
+            "motion": 8,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "gonggong": {
+          "name": "Gonggong",
+          "a": {
+            "inner": 29,
+            "solitude": 8,
+            "motion": 92,
+            "ritual": 29,
+            "appetite": 92,
+            "turn": 92
+          }
+        },
+        "zhulong": {
+          "name": "Zhulong",
+          "a": {
+            "inner": 92,
+            "solitude": 92,
+            "motion": 8,
+            "ritual": 50,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "houtu": {
+          "name": "Houtu",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "yi": {
+          "name": "Yi",
+          "a": {
+            "inner": 29,
+            "solitude": 8,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "jingwei": {
+          "name": "Jingwei",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 92
+          }
+        }
+      }
+    },
+    "egypt": {
+      "name": "Egyptian",
+      "figures": {
+        "isis": {
+          "name": "Isis",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 50
+          }
+        },
+        "osiris": {
+          "name": "Osiris",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 71
+          }
+        },
+        "horus": {
+          "name": "Horus",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "hathor": {
+          "name": "Hathor",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 71
+          }
+        },
+        "sekhmet": {
+          "name": "Sekhmet",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "thoth": {
+          "name": "Thoth",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "sobek": {
+          "name": "Sobek",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "amun": {
+          "name": "Amun",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 71
+          }
+        },
+        "ptah": {
+          "name": "Ptah",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 29
+          }
+        }
+      }
+    },
+    "et": {
+      "name": "Etruscan",
+      "figures": {
+        "tinia": {
+          "name": "Tinia",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "uni": {
+          "name": "Uni",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 92,
+            "turn": 29
+          }
+        },
+        "menrva": {
+          "name": "Menrva",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 8,
+            "turn": 71
+          }
+        },
+        "turan": {
+          "name": "Turan",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "aita": {
+          "name": "Aita",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 8,
+            "ritual": 50,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "charun": {
+          "name": "Charun",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "vanth": {
+          "name": "Vanth",
+          "a": {
+            "inner": 92,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "fufluns": {
+          "name": "Fufluns",
+          "a": {
+            "inner": 29,
+            "solitude": 8,
+            "motion": 71,
+            "ritual": 29,
+            "appetite": 71,
+            "turn": 92
+          }
+        }
+      }
+    },
+    "fi": {
+      "name": "Finnish",
+      "figures": {
+        "vainamoinen": {
+          "name": "Väinämöinen",
+          "a": {
+            "inner": 92,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 8,
+            "turn": 8
+          }
+        },
+        "ilmarinen": {
+          "name": "Ilmarinen",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "louhi": {
+          "name": "Louhi",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 92
+          }
+        },
+        "lemminkainen": {
+          "name": "Lemminkäinen",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 92,
+            "ritual": 29,
+            "appetite": 92,
+            "turn": 71
+          }
+        },
+        "kullervo": {
+          "name": "Kullervo",
+          "a": {
+            "inner": 92,
+            "solitude": 92,
+            "motion": 50,
+            "ritual": 29,
+            "appetite": 29,
+            "turn": 71
+          }
+        },
+        "tapio": {
+          "name": "Tapio",
+          "a": {
+            "inner": 29,
+            "solitude": 71,
+            "motion": 8,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "ahti": {
+          "name": "Ahti",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 92,
+            "turn": 71
+          }
+        },
+        "tuoni": {
+          "name": "Tuoni",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "greek": {
+      "name": "Greek",
+      "figures": {
+        "athena": {
+          "name": "Athena",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "artemis": {
+          "name": "Artemis",
+          "a": {
+            "inner": 50,
+            "solitude": 92,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "aphrodite": {
+          "name": "Aphrodite",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 50,
+            "appetite": 92,
+            "turn": 71
+          }
+        },
+        "demeter": {
+          "name": "Demeter",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "hera": {
+          "name": "Hera",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 50
+          }
+        },
+        "persephone": {
+          "name": "Persephone",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "hecate": {
+          "name": "Hecate",
+          "a": {
+            "inner": 92,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 50
+          }
+        },
+        "hestia": {
+          "name": "Hestia",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "eris": {
+          "name": "Eris",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 8,
+            "appetite": 71,
+            "turn": 92
+          }
+        }
+      }
+    },
+    "ht": {
+      "name": "Hittite",
+      "figures": {
+        "teshub": {
+          "name": "Teshub",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 71
+          }
+        },
+        "hepat": {
+          "name": "Hepat",
+          "a": {
+            "inner": 8,
+            "solitude": 8,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "arinna": {
+          "name": "Sun Goddess of Arinna",
+          "a": {
+            "inner": 29,
+            "solitude": 92,
+            "motion": 29,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "kumarbi": {
+          "name": "Kumarbi",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "telipinu": {
+          "name": "Telipinu",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 29,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "inara": {
+          "name": "Inara",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 29,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "lelwani": {
+          "name": "Lelwani",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "hannahanna": {
+          "name": "Hannahanna",
+          "a": {
+            "inner": 29,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "india": {
+      "name": "Vedic",
+      "figures": {
+        "indra": {
+          "name": "Indra",
+          "a": {
+            "inner": 29,
+            "solitude": 8,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "agni": {
+          "name": "Agni",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "varuna": {
+          "name": "Varuna",
+          "a": {
+            "inner": 92,
+            "solitude": 50,
+            "motion": 8,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "ushas": {
+          "name": "Ushas",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 50,
+            "turn": 92
+          }
+        },
+        "soma": {
+          "name": "Soma",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 50,
+            "appetite": 92,
+            "turn": 71
+          }
+        },
+        "rudra": {
+          "name": "Rudra",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 92,
+            "ritual": 29,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "vishnu": {
+          "name": "Vishnu",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "saraswati": {
+          "name": "Saraswati",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 8,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 29
+          }
+        }
+      }
+    },
+    "japan": {
+      "name": "Japanese",
+      "figures": {
+        "amaterasu": {
+          "name": "Amaterasu",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "susanoo": {
+          "name": "Susanoo",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 8,
+            "appetite": 92,
+            "turn": 92
+          }
+        },
+        "tsukuyomi": {
+          "name": "Tsukuyomi",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 8,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "okuninushi": {
+          "name": "Ōkuninushi",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "inari": {
+          "name": "Inari",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 50,
+            "appetite": 92,
+            "turn": 29
+          }
+        },
+        "hachiman": {
+          "name": "Hachiman",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "kumano": {
+          "name": "Kumano Gongen",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "takeminakata": {
+          "name": "Takeminakata",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 8,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 92
+          }
+        },
+        "uzume": {
+          "name": "Ame-no-Uzume",
+          "a": {
+            "inner": 8,
+            "solitude": 8,
+            "motion": 50,
+            "ritual": 29,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "sarutahiko": {
+          "name": "Sarutahiko",
+          "a": {
+            "inner": 29,
+            "solitude": 92,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "kr": {
+      "name": "Korean",
+      "figures": {
+        "hwanung": {
+          "name": "Hwanung",
+          "a": {
+            "inner": 50,
+            "solitude": 8,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 92
+          }
+        },
+        "dangun": {
+          "name": "Dangun",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 8,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "bari": {
+          "name": "Bari",
+          "a": {
+            "inner": 92,
+            "solitude": 71,
+            "motion": 71,
+            "ritual": 29,
+            "appetite": 29,
+            "turn": 71
+          }
+        },
+        "chilseong": {
+          "name": "Chilseong",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 8
+          }
+        },
+        "sanshin": {
+          "name": "Sanshin",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "yongwang": {
+          "name": "Yongwang",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 8
+          }
+        },
+        "yeongdeung": {
+          "name": "Yeongdeung",
+          "a": {
+            "inner": 8,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 8,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "jeoseungsaja": {
+          "name": "Jeoseungsaja",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 29
+          }
+        }
+      }
+    },
+    "meso": {
+      "name": "Mesopotamian",
+      "figures": {
+        "enki": {
+          "name": "Enki",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 29,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "inanna": {
+          "name": "Inanna",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 92
+          }
+        },
+        "marduk": {
+          "name": "Marduk",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "ereshkigal": {
+          "name": "Ereshkigal",
+          "a": {
+            "inner": 50,
+            "solitude": 92,
+            "motion": 8,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "shamash": {
+          "name": "Shamash",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 71,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "nergal": {
+          "name": "Nergal",
+          "a": {
+            "inner": 92,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 29,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "enlil": {
+          "name": "Enlil",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 8
+          }
+        },
+        "ninhursag": {
+          "name": "Ninhursag",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 8,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 29
+          }
+        }
+      }
+    },
+    "norse": {
+      "name": "Norse",
+      "figures": {
+        "odin": {
+          "name": "Odin",
+          "a": {
+            "inner": 92,
+            "solitude": 92,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 71
+          }
+        },
+        "thor": {
+          "name": "Thor",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "freyja": {
+          "name": "Freyja",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "frigg": {
+          "name": "Frigg",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 50
+          }
+        },
+        "baldr": {
+          "name": "Baldr",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "loki": {
+          "name": "Loki",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "tyr": {
+          "name": "Týr",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "njord": {
+          "name": "Njörðr",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "patron": {
+      "name": "Patron",
+      "figures": {
+        "hermes": {
+          "name": "Hermes",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "thor": {
+          "name": "Thor",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "isis": {
+          "name": "Isis",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "amaterasu": {
+          "name": "Amaterasu",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "brigid": {
+          "name": "Brigid",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "veles": {
+          "name": "Veles",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 8,
+            "ritual": 29,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "dayu": {
+          "name": "Yu the Great",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "ganesha": {
+          "name": "Ganesha",
+          "a": {
+            "inner": 71,
+            "solitude": 8,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "jupiter": {
+          "name": "Jupiter",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 50
+          }
+        },
+        "shamash": {
+          "name": "Shamash",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "ilmarinen": {
+          "name": "Ilmarinen",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 8
+          }
+        },
+        "quetzalcoatl": {
+          "name": "Quetzalcoatl",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 71
+          }
+        }
+      }
+    },
+    "pe": {
+      "name": "Persian",
+      "figures": {
+        "ohrmazd": {
+          "name": "Ahura Mazda",
+          "a": {
+            "inner": 50,
+            "solitude": 8,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "mithra": {
+          "name": "Mithra",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 8
+          }
+        },
+        "anahita": {
+          "name": "Anahita",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "tishtrya": {
+          "name": "Tishtrya",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 92
+          }
+        },
+        "verethragna": {
+          "name": "Verethragna",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 92,
+            "ritual": 29,
+            "appetite": 92,
+            "turn": 92
+          }
+        },
+        "atar": {
+          "name": "Atar",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 8,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 8
+          }
+        },
+        "sraosha": {
+          "name": "Sraosha",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 8,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "angra": {
+          "name": "Angra Mainyu",
+          "a": {
+            "inner": 50,
+            "solitude": 92,
+            "motion": 92,
+            "ritual": 29,
+            "appetite": 92,
+            "turn": 71
+          }
+        }
+      }
+    },
+    "po": {
+      "name": "Polynesian",
+      "figures": {
+        "maui": {
+          "name": "Maui",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "tangaroa": {
+          "name": "Tangaroa",
+          "a": {
+            "inner": 50,
+            "solitude": 92,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "tane": {
+          "name": "Tāne",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 8,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 50
+          }
+        },
+        "tu": {
+          "name": "Tū",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 8,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "rongo": {
+          "name": "Rongo",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "hina": {
+          "name": "Hina",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 29,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 71
+          }
+        },
+        "pele": {
+          "name": "Pele",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 8,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "whiro": {
+          "name": "Whiro",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 29,
+            "ritual": 29,
+            "appetite": 50,
+            "turn": 71
+          }
+        }
+      }
+    },
+    "pu": {
+      "name": "Punic",
+      "figures": {
+        "tanit": {
+          "name": "Tanit",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 92,
+            "turn": 29
+          }
+        },
+        "baalhammon": {
+          "name": "Baal Hammon",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 50
+          }
+        },
+        "melqart": {
+          "name": "Melqart",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "eshmun": {
+          "name": "Eshmun",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 8,
+            "turn": 50
+          }
+        },
+        "ashtart": {
+          "name": "Ashtart",
+          "a": {
+            "inner": 50,
+            "solitude": 8,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "kothar": {
+          "name": "Kothar",
+          "a": {
+            "inner": 92,
+            "solitude": 29,
+            "motion": 50,
+            "ritual": 29,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "resheph": {
+          "name": "Resheph",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "shadrapa": {
+          "name": "Shadrapa",
+          "a": {
+            "inner": 50,
+            "solitude": 92,
+            "motion": 8,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "rome": {
+      "name": "Roman",
+      "figures": {
+        "jupiter": {
+          "name": "Jupiter",
+          "a": {
+            "inner": 29,
+            "solitude": 8,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "mars": {
+          "name": "Mars",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "janus": {
+          "name": "Janus",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 92
+          }
+        },
+        "terminus": {
+          "name": "Terminus",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 8,
+            "turn": 29
+          }
+        },
+        "fides": {
+          "name": "Fides",
+          "a": {
+            "inner": 50,
+            "solitude": 29,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "fortuna": {
+          "name": "Fortuna",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "saturn": {
+          "name": "Saturn",
+          "a": {
+            "inner": 50,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 71
+          }
+        },
+        "vesta": {
+          "name": "Vesta",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "slavic": {
+      "name": "Slavic",
+      "figures": {
+        "perun": {
+          "name": "Perun",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "svetovid": {
+          "name": "Svetovid",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 29
+          }
+        },
+        "triglav": {
+          "name": "Triglav",
+          "a": {
+            "inner": 71,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 50
+          }
+        },
+        "mokosh": {
+          "name": "Mokosh",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 92,
+            "turn": 50
+          }
+        },
+        "chernobog": {
+          "name": "Chernobog",
+          "a": {
+            "inner": 92,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "morana": {
+          "name": "Morana",
+          "a": {
+            "inner": 71,
+            "solitude": 92,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 92
+          }
+        },
+        "dazhbog": {
+          "name": "Dazhbog",
+          "a": {
+            "inner": 29,
+            "solitude": 29,
+            "motion": 92,
+            "ritual": 29,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "lada": {
+          "name": "Lada",
+          "a": {
+            "inner": 50,
+            "solitude": 8,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 50
+          }
+        }
+      }
+    },
+    "ug": {
+      "name": "Ugaritic",
+      "figures": {
+        "el": {
+          "name": "El",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 71,
+            "appetite": 29,
+            "turn": 29
+          }
+        },
+        "baal": {
+          "name": "Baal",
+          "a": {
+            "inner": 8,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "anat": {
+          "name": "Anat",
+          "a": {
+            "inner": 8,
+            "solitude": 50,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 92
+          }
+        },
+        "asherah": {
+          "name": "Asherah",
+          "a": {
+            "inner": 50,
+            "solitude": 50,
+            "motion": 29,
+            "ritual": 92,
+            "appetite": 71,
+            "turn": 29
+          }
+        },
+        "mot": {
+          "name": "Mot",
+          "a": {
+            "inner": 92,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 29,
+            "appetite": 29,
+            "turn": 8
+          }
+        },
+        "yam": {
+          "name": "Yam",
+          "a": {
+            "inner": 29,
+            "solitude": 92,
+            "motion": 50,
+            "ritual": 50,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "kothar": {
+          "name": "Kothar",
+          "a": {
+            "inner": 29,
+            "solitude": 71,
+            "motion": 29,
+            "ritual": 29,
+            "appetite": 29,
+            "turn": 92
+          }
+        },
+        "shapash": {
+          "name": "Shapash",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 50,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 29
+          }
+        }
+      }
+    },
+    "yo": {
+      "name": "Yoruba",
+      "figures": {
+        "eshu": {
+          "name": "Eshu",
+          "a": {
+            "inner": 29,
+            "solitude": 50,
+            "motion": 92,
+            "ritual": 8,
+            "appetite": 71,
+            "turn": 71
+          }
+        },
+        "shango": {
+          "name": "Shango",
+          "a": {
+            "inner": 8,
+            "solitude": 8,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 50
+          }
+        },
+        "oya": {
+          "name": "Oya",
+          "a": {
+            "inner": 71,
+            "solitude": 29,
+            "motion": 92,
+            "ritual": 50,
+            "appetite": 50,
+            "turn": 92
+          }
+        },
+        "ogun": {
+          "name": "Ogun",
+          "a": {
+            "inner": 50,
+            "solitude": 92,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 71,
+            "turn": 8
+          }
+        },
+        "obatala": {
+          "name": "Obatala",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 8,
+            "ritual": 92,
+            "appetite": 50,
+            "turn": 50
+          }
+        },
+        "yemoja": {
+          "name": "Yemoja",
+          "a": {
+            "inner": 8,
+            "solitude": 29,
+            "motion": 71,
+            "ritual": 50,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "osun": {
+          "name": "Osun",
+          "a": {
+            "inner": 8,
+            "solitude": 71,
+            "motion": 50,
+            "ritual": 71,
+            "appetite": 50,
+            "turn": 71
+          }
+        },
+        "orunmila": {
+          "name": "Orunmila",
+          "a": {
+            "inner": 71,
+            "solitude": 71,
+            "motion": 8,
+            "ritual": 92,
+            "appetite": 29,
+            "turn": 50
+          }
+        }
+      }
+    }
+  }
+}

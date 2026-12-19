@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data or code, cite it as below."
+title: "World Myth Atlas: six-axis scores for 200 myth types"
+abstract: "Twenty-four tradition pools, 200 myth types, each positioned on six ordinal axes (inner, solitude, motion, ritual, appetite, turn), with the reference implementation of the weighted z-distance match used by the identity tests."
+authors:
+  - family-names: "Qing"
+    given-names: "Hang"
+    affiliation: "World Myth Atlas"
+date-released: "2026-12-19"
+url: "https://worldmythguide.com/method/pools/"
+repository-code: "https://github.com/chinamaxxingguide/world-myth-axes"
+license: "MIT"
+license-url: "https://github.com/chinamaxxingguide/world-myth-axes/blob/main/LICENSE"
+keywords:
+  - mythology
+  - comparative religion
+  - ordinal data
+  - open data
+  - world myth atlas
